@@ -1,5 +1,4 @@
 <!-- mcp-name: CSOAI-ORG/sql-builder-ai-mcp -->
-[![MCP Scorecard: 84/100](https://img.shields.io/badge/proofof.ai-84%2F100-5b21b6)](https://proofof.ai/scorecard/sql-builder-ai-mcp.html)
 
 # Sql Builder Ai MCP
 
@@ -76,7 +75,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 <p align="center">
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
-
 
 ## Configuration
 
