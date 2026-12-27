@@ -26,10 +26,10 @@ class TestMCPImport(unittest.TestCase):
 class TestAuthMiddleware(unittest.TestCase):
     def test_check_access_allows_empty_key_as_free_tier(self):
         """Empty API key maps to FREE tier and is allowed."""
-        from sql_builder_ai_mcp.auth_middleware import check_access, Tier
+        from sql_builder_ai_mcp.auth_middleware import check_access
         allowed, msg, tier = check_access("")
         self.assertTrue(allowed)
-        self.assertEqual(tier, Tier.FREE)
+        self.assertEqual(tier, "free")
         self.assertIsInstance(msg, str)
 
     def test_check_access_returns_tuple(self):
